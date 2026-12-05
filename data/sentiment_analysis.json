@@ -1,71 +1,71 @@
 [
   {
     "player_name": "David Raya Mart\u00edn",
-    "sentiment_score": -0.2701
+    "sentiment_score": 0.0419
   },
   {
     "player_name": "Kepa Arrizabalaga Revuelta",
-    "sentiment_score": -0.2412
+    "sentiment_score": -0.7917
   },
   {
     "player_name": "Illan Meslier",
-    "sentiment_score": -0.4733
+    "sentiment_score": -0.6917
   },
   {
     "player_name": "Gabriel dos Santos Magalh\u00e3es",
-    "sentiment_score": -0.1508
+    "sentiment_score": -0.1509
   },
   {
     "player_name": "Jurri\u00ebn Timber",
-    "sentiment_score": -0.0138
+    "sentiment_score": -0.9959
   },
   {
     "player_name": "William Saliba",
-    "sentiment_score": -0.0133
+    "sentiment_score": 0.0755
   },
   {
     "player_name": "Myles Lewis-Skelly",
-    "sentiment_score": 0.4417
+    "sentiment_score": 0.7498
   },
   {
     "player_name": "Riccardo Calafiori",
-    "sentiment_score": -0.3903
+    "sentiment_score": -0.4797
   },
   {
     "player_name": "Piero Hincapi\u00e9",
-    "sentiment_score": -0.347
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Benjamin White",
-    "sentiment_score": -0.4302
+    "sentiment_score": 0.1384
   },
   {
     "player_name": "Cristhian Mosquera",
-    "sentiment_score": 0.0714
+    "sentiment_score": 0.0443
   },
   {
     "player_name": "Bukayo Saka",
-    "sentiment_score": -0.3769
+    "sentiment_score": -0.6856
   },
   {
     "player_name": "Declan Rice",
-    "sentiment_score": -0.4691
+    "sentiment_score": -0.303
   },
   {
     "player_name": "Eberechi Eze",
-    "sentiment_score": -0.143
+    "sentiment_score": -0.4582
   },
   {
     "player_name": "Martin \u00d8degaard",
-    "sentiment_score": -0.1856
+    "sentiment_score": -0.1354
   },
   {
     "player_name": "Noni Madueke",
-    "sentiment_score": 0.2118
+    "sentiment_score": 0.2037
   },
   {
     "player_name": "Mikel Merino Zaz\u00f3n",
-    "sentiment_score": -0.0675
+    "sentiment_score": 0.0226
   },
   {
     "player_name": "Gabriel Martinelli Silva",
@@ -73,15 +73,15 @@
   },
   {
     "player_name": "Mart\u00edn Zubimendi Ib\u00e1\u00f1ez",
-    "sentiment_score": -0.7487
+    "sentiment_score": -0.2678
   },
   {
     "player_name": "Max Dowman",
-    "sentiment_score": -0.2959
+    "sentiment_score": 0.2221
   },
   {
     "player_name": "Ethan Nwaneri",
-    "sentiment_score": -0.2161
+    "sentiment_score": -0.4651
   },
   {
     "player_name": "F\u00e1bio Ferreira Vieira",
@@ -89,15 +89,15 @@
   },
   {
     "player_name": "Reiss Nelson",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.8647
   },
   {
     "player_name": "Viktor Gy\u00f6keres",
-    "sentiment_score": -0.5145
+    "sentiment_score": -0.6129
   },
   {
     "player_name": "Kai Havertz",
-    "sentiment_score": 0.3694
+    "sentiment_score": 0.0513
   },
   {
     "player_name": "Gabriel Fernando de Jesus",
@@ -105,7 +105,7 @@
   },
   {
     "player_name": "Ezri Konsa Ngoyo",
-    "sentiment_score": 0.1828
+    "sentiment_score": 0.2405
   },
   {
     "player_name": "Bruno Guimar\u00e3es Rodriguez Moura",
@@ -113,11 +113,11 @@
   },
   {
     "player_name": "Christos Tzolis",
-    "sentiment_score": -0.9471
+    "sentiment_score": -0.0172
   },
   {
     "player_name": "Marco Bizot",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3956
   },
   {
     "player_name": "Lucas Digne",
@@ -125,11 +125,11 @@
   },
   {
     "player_name": "Matty Cash",
-    "sentiment_score": 0.451
+    "sentiment_score": 0.5164
   },
   {
     "player_name": "Tyrone Mings",
-    "sentiment_score": 0.7712
+    "sentiment_score": 0.4302
   },
   {
     "player_name": "Pau Torres",
@@ -137,51 +137,51 @@
   },
   {
     "player_name": "Lamare Bogarde",
-    "sentiment_score": -0.406
+    "sentiment_score": -0.4297
   },
   {
     "player_name": "Ian Maatsen",
-    "sentiment_score": 0.5541
+    "sentiment_score": 0.631
   },
   {
     "player_name": "Victor Lindel\u00f6f",
-    "sentiment_score": -0.9652
-  },
-  {
-    "player_name": "Andr\u00e9s Garc\u00eda",
-    "sentiment_score": -0.6474
-  },
-  {
-    "player_name": "Kosta Nedeljkovic",
-    "sentiment_score": 0.6093
-  },
-  {
-    "player_name": "Emiliano Buend\u00eda Stati",
-    "sentiment_score": 0.781
-  },
-  {
-    "player_name": "Leon Bailey",
     "sentiment_score": 0.0
   },
   {
+    "player_name": "Andr\u00e9s Garc\u00eda",
+    "sentiment_score": 0.3648
+  },
+  {
+    "player_name": "Kosta Nedeljkovic",
+    "sentiment_score": 0.9743
+  },
+  {
+    "player_name": "Emiliano Buend\u00eda Stati",
+    "sentiment_score": 0.3902
+  },
+  {
+    "player_name": "Leon Bailey",
+    "sentiment_score": -0.7333
+  },
+  {
     "player_name": "John McGinn",
-    "sentiment_score": 0.7282
+    "sentiment_score": 0.753
   },
   {
     "player_name": "Ross Barkley",
-    "sentiment_score": 0.7021
+    "sentiment_score": 0.947
   },
   {
     "player_name": "Boubacar Kamara",
-    "sentiment_score": 0.1964
+    "sentiment_score": 0.0549
   },
   {
     "player_name": "Amadou Onana",
-    "sentiment_score": -0.3377
+    "sentiment_score": -0.1894
   },
   {
     "player_name": "Samuel Iling-Junior",
-    "sentiment_score": 0.2753
+    "sentiment_score": -0.0016
   },
   {
     "player_name": "Bradley Burrowes",
@@ -189,31 +189,31 @@
   },
   {
     "player_name": "George Hemmings",
-    "sentiment_score": 0.9785
+    "sentiment_score": 0.5178
   },
   {
     "player_name": "Alysson Edward Franco da Rocha dos Santos",
-    "sentiment_score": 0.9424
+    "sentiment_score": 0.8467
   },
   {
     "player_name": "Johan Manzambi",
-    "sentiment_score": 0.2392
+    "sentiment_score": 0.6781
   },
   {
     "player_name": "Joao Gomes",
-    "sentiment_score": 0.5724
+    "sentiment_score": 0.2724
   },
   {
     "player_name": "Ollie Watkins",
-    "sentiment_score": 0.9959
+    "sentiment_score": 0.9995
   },
   {
     "player_name": "Tammy Abraham",
-    "sentiment_score": -0.4392
+    "sentiment_score": -0.3863
   },
   {
     "player_name": "Alejandro Garnacho Ferreyra",
-    "sentiment_score": -0.2703
+    "sentiment_score": -0.3413
   },
   {
     "player_name": "Nicolas Jackson",
@@ -221,15 +221,15 @@
   },
   {
     "player_name": "Brian Madjo",
-    "sentiment_score": 0.8522
+    "sentiment_score": 0.8836
   },
   {
     "player_name": "Matteo Ruggeri",
-    "sentiment_score": -0.7135
+    "sentiment_score": -0.7298
   },
   {
     "player_name": "Zion Suzuki",
-    "sentiment_score": 0.8711
+    "sentiment_score": -0.5477
   },
   {
     "player_name": "Triston Rowe",
@@ -241,19 +241,19 @@
   },
   {
     "player_name": "Aaron Wan-Bissaka",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9584
   },
   {
     "player_name": "Leon Goretzka",
-    "sentiment_score": 0.6772
+    "sentiment_score": 0.895
   },
   {
     "player_name": "Taylor Harwood-Bellis",
-    "sentiment_score": 0.4173
+    "sentiment_score": 0.4653
   },
   {
     "player_name": "Ibrahim Mbaye",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9983
   },
   {
     "player_name": "James Wright",
@@ -265,7 +265,7 @@
   },
   {
     "player_name": "\u0110or\u0111e Petrovi\u0107",
-    "sentiment_score": 0.7138
+    "sentiment_score": 0.5482
   },
   {
     "player_name": "Fraser Forster",
@@ -277,27 +277,27 @@
   },
   {
     "player_name": "James Hill",
-    "sentiment_score": 0.2083
+    "sentiment_score": -0.1075
   },
   {
     "player_name": "Adrien Truffert",
-    "sentiment_score": -0.6604
+    "sentiment_score": -0.269
   },
   {
     "player_name": "Bafod\u00e9 Diakit\u00e9",
-    "sentiment_score": 0.9843
+    "sentiment_score": 0.0907
   },
   {
     "player_name": "Veljko Milosavljevic",
-    "sentiment_score": -0.9979
+    "sentiment_score": -0.7318
   },
   {
     "player_name": "Adam Smith",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.7531
   },
   {
     "player_name": "Juli\u00e1n Araujo Z\u00fa\u00f1iga",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9871
   },
   {
     "player_name": "Julio Soler Barreto",
@@ -305,35 +305,35 @@
   },
   {
     "player_name": "Rayan Vitor Simpl\u00edcio Rocha",
-    "sentiment_score": -0.837
+    "sentiment_score": 0.5481
   },
   {
     "player_name": "Marcus Tavernier",
-    "sentiment_score": 0.4321
+    "sentiment_score": 0.3679
   },
   {
     "player_name": "Alex Scott",
-    "sentiment_score": 0.4323
+    "sentiment_score": -0.1147
   },
   {
     "player_name": "Justin Kluivert",
-    "sentiment_score": 0.571
+    "sentiment_score": 0.4654
   },
   {
     "player_name": "Lewis Cook",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.7535
   },
   {
     "player_name": "Ben Gannon-Doak",
-    "sentiment_score": -0.8769
+    "sentiment_score": -0.2344
   },
   {
     "player_name": "Tyler Adams",
-    "sentiment_score": 0.9914
+    "sentiment_score": 0.5751
   },
   {
     "player_name": "David Brooks",
-    "sentiment_score": 0.283
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Ryan Christie",
@@ -341,19 +341,19 @@
   },
   {
     "player_name": "Alex T\u00f3th",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.5812
   },
   {
     "player_name": "Amine Adli",
-    "sentiment_score": 0.972
+    "sentiment_score": 0.961
   },
   {
     "player_name": "Junior Kroupi",
-    "sentiment_score": 0.1288
+    "sentiment_score": -0.3757
   },
   {
     "player_name": "Francisco Evanilson de Lima Barbosa",
-    "sentiment_score": 0.9871
+    "sentiment_score": 0.1483
   },
   {
     "player_name": "Enes \u00dcnal",
@@ -361,15 +361,15 @@
   },
   {
     "player_name": "\u00c1lvaro Rodr\u00edguez",
-    "sentiment_score": 0.9985
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Ant\u00f3nio Jo\u00e3o Pereira de Albuquerque Tavares da Silva",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9975
   },
   {
     "player_name": "Juanlu S\u00e1nchez",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.3426
   },
   {
     "player_name": "Daniel Jebbison",
@@ -377,11 +377,11 @@
   },
   {
     "player_name": "Michele Di Gregorio",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9995
   },
   {
     "player_name": "Caoimh\u00edn Kelleher",
-    "sentiment_score": 0.5755
+    "sentiment_score": 0.5819
   },
   {
     "player_name": "H\u00e1kon Rafn Valdimarsson",
@@ -389,27 +389,27 @@
   },
   {
     "player_name": "Nathan Collins",
-    "sentiment_score": 0.5794
+    "sentiment_score": 0.1603
   },
   {
     "player_name": "Sepp van den Berg",
-    "sentiment_score": -0.0454
+    "sentiment_score": -0.1865
   },
   {
     "player_name": "Keane Lewis-Potter",
-    "sentiment_score": 0.5209
+    "sentiment_score": 0.5859
   },
   {
     "player_name": "Kristoffer Ajer",
-    "sentiment_score": -0.1465
+    "sentiment_score": 0.0501
   },
   {
     "player_name": "Michael Kayode",
-    "sentiment_score": -0.9375
+    "sentiment_score": -0.2094
   },
   {
     "player_name": "Rico Henry",
-    "sentiment_score": -0.9534
+    "sentiment_score": -0.7707
   },
   {
     "player_name": "Aaron Hickey",
@@ -421,63 +421,63 @@
   },
   {
     "player_name": "Jannik Schuster",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.1883
   },
   {
     "player_name": "Kevin Schade",
-    "sentiment_score": 0.0049
+    "sentiment_score": 0.1846
   },
   {
     "player_name": "Dango Ouattara",
-    "sentiment_score": 0.1918
+    "sentiment_score": 0.3256
   },
   {
     "player_name": "Mikkel Damsgaard",
-    "sentiment_score": 0.8748
+    "sentiment_score": 0.8704
   },
   {
     "player_name": "Mathias Jensen",
-    "sentiment_score": 0.9932
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Vitaly Janelt",
-    "sentiment_score": 0.3398
+    "sentiment_score": 0.6083
   },
   {
     "player_name": "Antoni Milambo",
-    "sentiment_score": 0.3095
+    "sentiment_score": 0.1589
   },
   {
     "player_name": "F\u00e1bio Freitas Gouveia Carvalho",
-    "sentiment_score": 0.9536
+    "sentiment_score": 0.5204
   },
   {
     "player_name": "Yehor Yarmoliuk",
-    "sentiment_score": 0.19
+    "sentiment_score": -0.0572
   },
   {
     "player_name": "Josh Dasilva",
-    "sentiment_score": -0.9688
+    "sentiment_score": -0.9911
   },
   {
     "player_name": "Jaidon Anthony",
-    "sentiment_score": 0.2563
+    "sentiment_score": 0.3264
   },
   {
     "player_name": "Igor Thiago Nascimento Rodrigues",
-    "sentiment_score": -0.5863
+    "sentiment_score": 0.5965
   },
   {
     "player_name": "Kaye Furo",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.028
   },
   {
     "player_name": "Callum Wilson",
-    "sentiment_score": 0.1506
+    "sentiment_score": 0.1197
   },
   {
     "player_name": "Mamadou Sangar\u00e9",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.0084
   },
   {
     "player_name": "El Hadji Malick Diouf",
@@ -489,7 +489,7 @@
   },
   {
     "player_name": "Benjamin Fredrick",
-    "sentiment_score": 0.2508
+    "sentiment_score": -0.0863
   },
   {
     "player_name": "Ellery Balcombe",
@@ -497,7 +497,7 @@
   },
   {
     "player_name": "Bart Verbruggen",
-    "sentiment_score": 0.5902
+    "sentiment_score": 0.6184
   },
   {
     "player_name": "Jason Steele",
@@ -509,15 +509,15 @@
   },
   {
     "player_name": "Olivier Boscagli",
-    "sentiment_score": -0.4417
+    "sentiment_score": -0.0294
   },
   {
     "player_name": "Maxim De Cuyper",
-    "sentiment_score": 0.7939
+    "sentiment_score": 0.4286
   },
   {
     "player_name": "Lewis Dunk",
-    "sentiment_score": 0.2273
+    "sentiment_score": 0.1711
   },
   {
     "player_name": "Diego Coppola",
@@ -529,27 +529,27 @@
   },
   {
     "player_name": "Jo\u00e3o Pedro Loureiro da Costa",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.8236
   },
   {
     "player_name": "Michael Svoboda",
-    "sentiment_score": 0.2828
+    "sentiment_score": 0.161
   },
   {
     "player_name": "Mitoma Kaoru",
-    "sentiment_score": -0.8819
+    "sentiment_score": -0.2375
   },
   {
     "player_name": "Yankuba Minteh",
-    "sentiment_score": 0.2813
+    "sentiment_score": 0.4097
   },
   {
     "player_name": "Jack Hinshelwood",
-    "sentiment_score": -0.1951
+    "sentiment_score": -0.0639
   },
   {
     "player_name": "Pascal Gro\u00df",
-    "sentiment_score": 0.2234
+    "sentiment_score": 0.771
   },
   {
     "player_name": "Georginio Rutter",
@@ -557,27 +557,27 @@
   },
   {
     "player_name": "Matt O'Riley",
-    "sentiment_score": 0.2584
+    "sentiment_score": 0.5577
   },
   {
     "player_name": "Diego G\u00f3mez Amarilla",
-    "sentiment_score": 0.448
+    "sentiment_score": 0.6863
   },
   {
     "player_name": "Facundo Buonanotte",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3102
   },
   {
     "player_name": "Yasin Ayari",
-    "sentiment_score": 0.602
+    "sentiment_score": 0.5107
   },
   {
     "player_name": "Mats Wieffer",
-    "sentiment_score": 0.1649
+    "sentiment_score": 0.2772
   },
   {
     "player_name": "Harry Howell",
-    "sentiment_score": -0.9518
+    "sentiment_score": -0.6366
   },
   {
     "player_name": "Tom Watson",
@@ -589,39 +589,39 @@
   },
   {
     "player_name": "Zadok Yohanna",
-    "sentiment_score": -0.2285
+    "sentiment_score": -0.6201
   },
   {
     "player_name": "Stefanos Tzimas",
-    "sentiment_score": 0.9435
+    "sentiment_score": 0.2173
   },
   {
     "player_name": "Charalampos Kostoulas",
-    "sentiment_score": 0.6613
+    "sentiment_score": 0.4369
   },
   {
     "player_name": "Evan Ferguson",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.126
   },
   {
     "player_name": "Pascal Struijk",
-    "sentiment_score": -0.1042
+    "sentiment_score": 0.0421
   },
   {
     "player_name": "Luka Vu\u0161kovi\u0107",
-    "sentiment_score": 0.0529
+    "sentiment_score": 0.1264
   },
   {
     "player_name": "Promise David",
-    "sentiment_score": 0.2021
+    "sentiment_score": -0.0778
   },
   {
     "player_name": "Ibrahim Osman",
-    "sentiment_score": 0.3048
+    "sentiment_score": -0.2576
   },
   {
     "player_name": "Malick Yalcouy\u00e9",
-    "sentiment_score": -0.1123
+    "sentiment_score": -0.4938
   },
   {
     "player_name": "Jaouen Hadjam",
@@ -629,15 +629,15 @@
   },
   {
     "player_name": "Amario Cozier-Duberry",
-    "sentiment_score": -0.3011
+    "sentiment_score": -0.6074
   },
   {
     "player_name": "Jos\u00e9 Mar\u00eda Andr\u00e9s Baixauli",
-    "sentiment_score": 0.1794
+    "sentiment_score": 0.561
   },
   {
     "player_name": "Femi Azeez",
-    "sentiment_score": 0.3414
+    "sentiment_score": 0.5207
   },
   {
     "player_name": "Younes Ibrahim",
@@ -645,23 +645,23 @@
   },
   {
     "player_name": "Emiliano Mart\u00ednez Romero",
-    "sentiment_score": 0.6048
+    "sentiment_score": 0.8922
   },
   {
     "player_name": "Morgan Rogers",
-    "sentiment_score": -0.0847
+    "sentiment_score": -0.0515
   },
   {
     "player_name": "Jordan Henderson",
-    "sentiment_score": 0.5121
+    "sentiment_score": -0.4557
   },
   {
     "player_name": "Danny Welbeck",
-    "sentiment_score": -0.1116
+    "sentiment_score": 0.3682
   },
   {
     "player_name": "Robert Lynch S\u00e1nchez",
-    "sentiment_score": -0.9837
+    "sentiment_score": -0.9856
   },
   {
     "player_name": "Filip J\u00f6rgensen",
@@ -669,7 +669,7 @@
   },
   {
     "player_name": "Reece James",
-    "sentiment_score": 0.1935
+    "sentiment_score": 0.4793
   },
   {
     "player_name": "Trevoh Chalobah",
@@ -677,11 +677,11 @@
   },
   {
     "player_name": "Malo Gusto",
-    "sentiment_score": -0.1421
+    "sentiment_score": 0.392
   },
   {
     "player_name": "Wesley Fofana",
-    "sentiment_score": -0.2963
+    "sentiment_score": -0.0623
   },
   {
     "player_name": "Beno\u00eet Badiashile Mukinayi",
@@ -689,51 +689,51 @@
   },
   {
     "player_name": "Jorrel Hato",
-    "sentiment_score": 0.1801
+    "sentiment_score": -0.3538
   },
   {
     "player_name": "Levi Samuels Colwill",
-    "sentiment_score": 0.7694
+    "sentiment_score": 0.8311
   },
   {
     "player_name": "Mamadou Sarr",
-    "sentiment_score": -0.0529
+    "sentiment_score": -0.2239
   },
   {
     "player_name": "Josh Acheampong",
-    "sentiment_score": 0.5597
+    "sentiment_score": 0.6795
   },
   {
     "player_name": "Marco Palestra",
-    "sentiment_score": -0.4163
+    "sentiment_score": -0.2439
   },
   {
     "player_name": "Cole Palmer",
-    "sentiment_score": -0.5661
+    "sentiment_score": -0.2368
   },
   {
     "player_name": "Pedro Lomba Neto",
-    "sentiment_score": 0.6711
+    "sentiment_score": 0.4928
   },
   {
     "player_name": "Est\u00eav\u00e3o Almeida de Oliveira Gon\u00e7alves",
-    "sentiment_score": 0.4407
+    "sentiment_score": 0.4363
   },
   {
     "player_name": "Jamie Bynoe-Gittens",
-    "sentiment_score": -0.1642
+    "sentiment_score": 0.6045
   },
   {
     "player_name": "Mois\u00e9s Caicedo Corozo",
-    "sentiment_score": 0.294
+    "sentiment_score": 0.317
   },
   {
     "player_name": "Rom\u00e9o Lavia",
-    "sentiment_score": 0.0478
+    "sentiment_score": 0.1209
   },
   {
     "player_name": "D\u00e1rio Lu\u00eds Essugo",
-    "sentiment_score": 0.2204
+    "sentiment_score": 0.4611
   },
   {
     "player_name": "Geovany Quenda",
@@ -741,11 +741,11 @@
   },
   {
     "player_name": "Jo\u00e3o Pedro Junqueira de Jesus",
-    "sentiment_score": 0.2052
+    "sentiment_score": -0.0992
   },
   {
     "player_name": "Marc Guiu Paz",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.1212
   },
   {
     "player_name": "Shumaira Mheuka",
@@ -753,31 +753,31 @@
   },
   {
     "player_name": "Emmanuel Emegha",
-    "sentiment_score": 0.208
+    "sentiment_score": 0.421
   },
   {
     "player_name": "Maxence Lacroix",
-    "sentiment_score": 0.2053
+    "sentiment_score": 0.0573
   },
   {
     "player_name": "Mike Penders",
-    "sentiment_score": -0.18
+    "sentiment_score": -0.5434
   },
   {
     "player_name": "Aaron Anselmino",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.424
   },
   {
     "player_name": "Valent\u00edn Barco",
-    "sentiment_score": 0.42
+    "sentiment_score": 0.5873
   },
   {
     "player_name": "Pep Chavarr\u00eda",
-    "sentiment_score": -0.2497
+    "sentiment_score": -0.0406
   },
   {
     "player_name": "Mahdi Nicoll-Jazuli",
-    "sentiment_score": 0.7074
+    "sentiment_score": 0.7072
   },
   {
     "player_name": "Teddy Sharman-Lowe",
@@ -785,19 +785,19 @@
   },
   {
     "player_name": "Olutayo Subuloye",
-    "sentiment_score": 0.9216
+    "sentiment_score": 0.165
   },
   {
     "player_name": "Ethan Pinnock",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.2841
   },
   {
     "player_name": "Frank Onyeka",
-    "sentiment_score": -0.3926
+    "sentiment_score": -0.757
   },
   {
     "player_name": "Carl Rushworth",
-    "sentiment_score": 0.9442
+    "sentiment_score": 0.0807
   },
   {
     "player_name": "Oliver Dovin",
@@ -805,19 +805,19 @@
   },
   {
     "player_name": "Ben Wilson",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.8441
   },
   {
     "player_name": "Bobby Thomas",
-    "sentiment_score": 0.9414
+    "sentiment_score": 0.8054
   },
   {
     "player_name": "Liam Kitching",
-    "sentiment_score": 0.9813
+    "sentiment_score": 0.5635
   },
   {
     "player_name": "Milan van Ewijk",
-    "sentiment_score": -0.1986
+    "sentiment_score": -0.0003
   },
   {
     "player_name": "Jay Dasilva",
@@ -825,19 +825,19 @@
   },
   {
     "player_name": "Kaine Kesler-Hayden",
-    "sentiment_score": 0.9933
+    "sentiment_score": 0.549
   },
   {
     "player_name": "Jake Bidwell",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.946
   },
   {
     "player_name": "Joel Latibeaudiere",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.989
   },
   {
     "player_name": "Luke Woolfenden",
-    "sentiment_score": 0.0275
+    "sentiment_score": -0.6555
   },
   {
     "player_name": "Miguel Brau",
@@ -845,39 +845,39 @@
   },
   {
     "player_name": "Aur\u00e8le Amenda",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.2182
   },
   {
     "player_name": "Jack Rudoni",
-    "sentiment_score": 0.1798
+    "sentiment_score": 0.1624
   },
   {
     "player_name": "Matt Grimes",
-    "sentiment_score": 0.8073
+    "sentiment_score": 0.9128
   },
   {
     "player_name": "Tatsuhiro Sakamoto",
-    "sentiment_score": 0.0678
+    "sentiment_score": -0.1205
   },
   {
     "player_name": "Ephron Mason-Clark",
-    "sentiment_score": 0.4871
+    "sentiment_score": 0.4071
   },
   {
     "player_name": "Josh Eccles",
-    "sentiment_score": -0.0729
+    "sentiment_score": -0.9172
   },
   {
     "player_name": "Victor Torp",
-    "sentiment_score": 0.8151
+    "sentiment_score": -0.5233
   },
   {
     "player_name": "George Shepherd",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9903
   },
   {
     "player_name": "Loum Tchaouna",
-    "sentiment_score": -0.4252
+    "sentiment_score": -0.5321
   },
   {
     "player_name": "Raphael Borges Rodrigues",
@@ -885,15 +885,15 @@
   },
   {
     "player_name": "Kai Andrews",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.8771
   },
   {
     "player_name": "Haji Wright",
-    "sentiment_score": 0.1601
+    "sentiment_score": -0.149
   },
   {
     "player_name": "Brandon Thomas-Asante",
-    "sentiment_score": 0.6438
+    "sentiment_score": 0.6184
   },
   {
     "player_name": "Ellis Simms",
@@ -905,23 +905,23 @@
   },
   {
     "player_name": "Norman Bassette",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9528
   },
   {
     "player_name": "Taiwo Awoniyi",
-    "sentiment_score": -0.5075
+    "sentiment_score": 0.0546
   },
   {
     "player_name": "Caleb Yirenkyi",
-    "sentiment_score": 0.0085
+    "sentiment_score": -0.4287
   },
   {
     "player_name": "Gustavo Hamer",
-    "sentiment_score": 0.3388
+    "sentiment_score": 0.9984
   },
   {
     "player_name": "Sidiki Cherif",
-    "sentiment_score": 0.8308
+    "sentiment_score": 0.9153
   },
   {
     "player_name": "Dan Bentley",
@@ -929,23 +929,23 @@
   },
   {
     "player_name": "Yann Gboho",
-    "sentiment_score": 0.867
+    "sentiment_score": 0.8295
   },
   {
     "player_name": "Stephen Mfuni",
-    "sentiment_score": 0.9868
+    "sentiment_score": 0.9827
   },
   {
     "player_name": "Evann Guessand",
-    "sentiment_score": 0.8245
+    "sentiment_score": 0.81
   },
   {
     "player_name": "Axel Disasi",
-    "sentiment_score": -0.1369
+    "sentiment_score": -0.699
   },
   {
     "player_name": "Dean Henderson",
-    "sentiment_score": 0.5751
+    "sentiment_score": 0.5915
   },
   {
     "player_name": "Walter Ben\u00edtez",
@@ -953,19 +953,19 @@
   },
   {
     "player_name": "Chris Richards",
-    "sentiment_score": -0.0329
+    "sentiment_score": 0.339
   },
   {
     "player_name": "Jaydee Canvot",
-    "sentiment_score": -0.1864
+    "sentiment_score": -0.506
   },
   {
     "player_name": "Tyrick Mitchell",
-    "sentiment_score": 0.1277
+    "sentiment_score": 0.1983
   },
   {
     "player_name": "Borna Sosa",
-    "sentiment_score": 0.9956
+    "sentiment_score": 0.3976
   },
   {
     "player_name": "Chadi Riad Dnanou",
@@ -977,15 +977,15 @@
   },
   {
     "player_name": "Isma\u00efla Sarr",
-    "sentiment_score": -0.6551
+    "sentiment_score": -0.6329
   },
   {
     "player_name": "Adam Wharton",
-    "sentiment_score": 0.5901
+    "sentiment_score": 0.7228
   },
   {
     "player_name": "Y\u00e9remy Pino Santos",
-    "sentiment_score": 0.8997
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Will Hughes",
@@ -993,11 +993,11 @@
   },
   {
     "player_name": "Jefferson Lerma Sol\u00eds",
-    "sentiment_score": 0.7716
+    "sentiment_score": 0.1347
   },
   {
     "player_name": "Daichi Kamada",
-    "sentiment_score": -0.9874
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Justin Devenny",
@@ -1009,11 +1009,11 @@
   },
   {
     "player_name": "Matheus Fran\u00e7a de Oliveira",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.8715
   },
   {
     "player_name": "Cheick Doucour\u00e9",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.4299
   },
   {
     "player_name": "Jesurun Rak-Sakyi",
@@ -1029,11 +1029,11 @@
   },
   {
     "player_name": "J\u00f8rgen Strand Larsen",
-    "sentiment_score": 0.0304
+    "sentiment_score": 0.1678
   },
   {
     "player_name": "Jean-Philippe Mateta",
-    "sentiment_score": 0.5125
+    "sentiment_score": 0.3786
   },
   {
     "player_name": "Eddie Nketiah",
@@ -1045,7 +1045,7 @@
   },
   {
     "player_name": "Dwight McNeil",
-    "sentiment_score": -0.1956
+    "sentiment_score": -0.9786
   },
   {
     "player_name": "Remi Matthews",
@@ -1053,11 +1053,11 @@
   },
   {
     "player_name": "Takehiro Tomiyasu",
-    "sentiment_score": 0.8208
+    "sentiment_score": 0.5001
   },
   {
     "player_name": "Anan Khalaili",
-    "sentiment_score": 0.3821
+    "sentiment_score": -0.5174
   },
   {
     "player_name": "Zavier Gozo",
@@ -1065,11 +1065,11 @@
   },
   {
     "player_name": "Honest Ahanor",
-    "sentiment_score": -0.7879
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Ben Chilwell",
-    "sentiment_score": 0.9368
+    "sentiment_score": 0.8746
   },
   {
     "player_name": "Quinten Timber",
@@ -1077,19 +1077,19 @@
   },
   {
     "player_name": "Dar\u00edo Osorio",
-    "sentiment_score": 0.1356
+    "sentiment_score": -0.4928
   },
   {
     "player_name": "Christian N\u00f8rgaard",
-    "sentiment_score": -0.4013
+    "sentiment_score": -0.7122
   },
   {
     "player_name": "Brennan Johnson",
-    "sentiment_score": -0.2977
+    "sentiment_score": 0.0266
   },
   {
     "player_name": "Jordan Pickford",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.7404
   },
   {
     "player_name": "Mark Travers",
@@ -1097,71 +1097,71 @@
   },
   {
     "player_name": "Tom King",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.5093
   },
   {
     "player_name": "James Tarkowski",
-    "sentiment_score": -0.4453
+    "sentiment_score": -0.7439
   },
   {
     "player_name": "Jarrad Branthwaite",
-    "sentiment_score": -0.263
+    "sentiment_score": -0.6167
   },
   {
     "player_name": "Michael Keane",
-    "sentiment_score": -0.0065
+    "sentiment_score": 0.1444
   },
   {
     "player_name": "Jake O'Brien",
-    "sentiment_score": -0.1628
+    "sentiment_score": 0.2098
   },
   {
     "player_name": "Vitalii Mykolenko",
-    "sentiment_score": 0.6002
+    "sentiment_score": 0.8422
   },
   {
     "player_name": "Nathan Patterson",
-    "sentiment_score": -0.4327
+    "sentiment_score": 0.9906
   },
   {
     "player_name": "Adam Aznou",
-    "sentiment_score": 0.868
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Kiernan Dewsbury-Hall",
-    "sentiment_score": 0.13
+    "sentiment_score": -0.1997
   },
   {
     "player_name": "Jack Grealish",
-    "sentiment_score": 0.0981
+    "sentiment_score": 0.0702
   },
   {
     "player_name": "James Garner",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.589
   },
   {
     "player_name": "Tyrique George",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.8913
   },
   {
     "player_name": "Carlos Alcaraz Dur\u00e1n",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.3022
   },
   {
     "player_name": "Harrison Armstrong",
-    "sentiment_score": 0.9571
+    "sentiment_score": 0.9528
   },
   {
     "player_name": "Tyler Dibling",
-    "sentiment_score": -0.1866
+    "sentiment_score": -0.6363
   },
   {
     "player_name": "Merlin R\u00f6hl",
-    "sentiment_score": 0.5449
+    "sentiment_score": -0.1341
   },
   {
     "player_name": "Hayden Hackney",
-    "sentiment_score": -0.1924
+    "sentiment_score": -0.1465
   },
   {
     "player_name": "Norberto Bercique Gomes Betuncal",
@@ -1169,7 +1169,7 @@
   },
   {
     "player_name": "Thierno Barry",
-    "sentiment_score": -0.2745
+    "sentiment_score": -0.4587
   },
   {
     "player_name": "Ainsley Maitland-Niles",
@@ -1181,27 +1181,27 @@
   },
   {
     "player_name": "George Pickford",
-    "sentiment_score": 0.9676
+    "sentiment_score": 0.9466
   },
   {
     "player_name": "Bernd Leno",
-    "sentiment_score": -0.1741
+    "sentiment_score": 0.2896
   },
   {
     "player_name": "Benjamin Lecomte",
-    "sentiment_score": 0.2409
+    "sentiment_score": -0.0968
   },
   {
     "player_name": "Alfie McNally",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3964
   },
   {
     "player_name": "Joachim Andersen",
-    "sentiment_score": 0.7772
+    "sentiment_score": 0.9937
   },
   {
     "player_name": "Antonee Robinson",
-    "sentiment_score": 0.4919
+    "sentiment_score": 0.7061
   },
   {
     "player_name": "Jorge Cuenca Barreno",
@@ -1209,11 +1209,11 @@
   },
   {
     "player_name": "Kenny Tete",
-    "sentiment_score": 0.2212
+    "sentiment_score": 0.0303
   },
   {
     "player_name": "Calvin Bassey",
-    "sentiment_score": 0.2566
+    "sentiment_score": -0.0982
   },
   {
     "player_name": "Timothy Castagne",
@@ -1221,23 +1221,23 @@
   },
   {
     "player_name": "Alex Iwobi",
-    "sentiment_score": -0.5817
+    "sentiment_score": 0.8757
   },
   {
     "player_name": "Emile Smith Rowe",
-    "sentiment_score": -0.2837
+    "sentiment_score": -0.8017
   },
   {
     "player_name": "Kevin Santos Lopes de Macedo",
-    "sentiment_score": 0.588
+    "sentiment_score": 0.0179
   },
   {
     "player_name": "Oscar Bobb",
-    "sentiment_score": -0.6944
+    "sentiment_score": -0.6976
   },
   {
     "player_name": "Sander Berge",
-    "sentiment_score": -0.9292
+    "sentiment_score": 0.6628
   },
   {
     "player_name": "Tom Cairney",
@@ -1245,11 +1245,11 @@
   },
   {
     "player_name": "Josh King",
-    "sentiment_score": -0.1476
+    "sentiment_score": -0.2097
   },
   {
     "player_name": "Ryan Sessegnon",
-    "sentiment_score": 0.3099
+    "sentiment_score": 0.2413
   },
   {
     "player_name": "Harrison Reed",
@@ -1257,7 +1257,7 @@
   },
   {
     "player_name": "Rodrigo Muniz Carvalho",
-    "sentiment_score": 0.6404
+    "sentiment_score": 0.2456
   },
   {
     "player_name": "Jonah Kusi-Asare",
@@ -1273,15 +1273,15 @@
   },
   {
     "player_name": "Shea Charles",
-    "sentiment_score": 0.8754
+    "sentiment_score": 0.08
   },
   {
     "player_name": "Luc De Fougerolles",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.0271
   },
   {
     "player_name": "Macaulay Zepa",
-    "sentiment_score": -0.1196
+    "sentiment_score": -0.3902
   },
   {
     "player_name": "Hugo Larsson",
@@ -1289,19 +1289,19 @@
   },
   {
     "player_name": "Manuel \u00c1ngel Mor\u00e1n Ib\u00e1\u00f1ez",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.6568
   },
   {
     "player_name": "David Affengruber",
-    "sentiment_score": -0.8509
+    "sentiment_score": 0.0072
   },
   {
     "player_name": "Dino Kaiser",
-    "sentiment_score": 0.8971
+    "sentiment_score": 0.8522
   },
   {
     "player_name": "Tim Iroegbunam",
-    "sentiment_score": -0.9964
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Dillon Phillips",
@@ -1313,11 +1313,11 @@
   },
   {
     "player_name": "Harvey Cartwright",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.7298
   },
   {
     "player_name": "Thimoth\u00e9e Lo-Tutala",
-    "sentiment_score": 0.9812
+    "sentiment_score": 0.958
   },
   {
     "player_name": "John Egan",
@@ -1329,11 +1329,11 @@
   },
   {
     "player_name": "Semi Ajayi",
-    "sentiment_score": 0.4139
+    "sentiment_score": 0.1017
   },
   {
     "player_name": "Lewie Coyle",
-    "sentiment_score": 0.4381
+    "sentiment_score": 0.4842
   },
   {
     "player_name": "Cody Drameh",
@@ -1341,7 +1341,7 @@
   },
   {
     "player_name": "Ryan Giles",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.1485
   },
   {
     "player_name": "Matty Jacob",
@@ -1357,7 +1357,7 @@
   },
   {
     "player_name": "Mohamed Belloumi",
-    "sentiment_score": 0.4834
+    "sentiment_score": 0.0949
   },
   {
     "player_name": "Liam Millar",
@@ -1369,11 +1369,11 @@
   },
   {
     "player_name": "Matt Crooks",
-    "sentiment_score": -0.328
+    "sentiment_score": -0.081
   },
   {
     "player_name": "Regan Slater",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.471
   },
   {
     "player_name": "Eliot Matazo",
@@ -1393,7 +1393,7 @@
   },
   {
     "player_name": "Oli McBurnie",
-    "sentiment_score": 0.3786
+    "sentiment_score": 0.0751
   },
   {
     "player_name": "David Akintola",
@@ -1401,11 +1401,11 @@
   },
   {
     "player_name": "Darko Gyabi",
-    "sentiment_score": 0.9963
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Enis Destan",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.8311
   },
   {
     "player_name": "Mason Burstow",
@@ -1413,7 +1413,7 @@
   },
   {
     "player_name": "Joe Gelhardt",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3098
   },
   {
     "player_name": "Matt Targett",
@@ -1425,7 +1425,7 @@
   },
   {
     "player_name": "Konstantinos Tzolakis",
-    "sentiment_score": 0.3586
+    "sentiment_score": -0.1656
   },
   {
     "player_name": "Jens Hjert\u00f8-Dahl",
@@ -1433,11 +1433,11 @@
   },
   {
     "player_name": "Elliot Stroud",
-    "sentiment_score": -0.7531
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Lucas Herrington",
-    "sentiment_score": 0.8325
+    "sentiment_score": 0.9613
   },
   {
     "player_name": "Nobel Mendy",
@@ -1445,11 +1445,11 @@
   },
   {
     "player_name": "Lucas Gourna-Douath",
-    "sentiment_score": 0.9697
+    "sentiment_score": 0.9525
   },
   {
     "player_name": "Mohamed-Ali Cho",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9619
   },
   {
     "player_name": "Ilyas Ansah",
@@ -1457,7 +1457,7 @@
   },
   {
     "player_name": "Robinio Vaz",
-    "sentiment_score": -0.6456
+    "sentiment_score": -0.505
   },
   {
     "player_name": "Brooke Norton-Cuffy",
@@ -1465,7 +1465,7 @@
   },
   {
     "player_name": "Sorba Thomas",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.7508
   },
   {
     "player_name": "Christos Mouzakitis",
@@ -1473,15 +1473,15 @@
   },
   {
     "player_name": "Issa Diop",
-    "sentiment_score": 0.034
+    "sentiment_score": -0.123
   },
   {
     "player_name": "Sa\u0161a Luki\u0107",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.5034
   },
   {
     "player_name": "Christian Walton",
-    "sentiment_score": 0.5417
+    "sentiment_score": 0.4013
   },
   {
     "player_name": "Alex Palmer",
@@ -1497,11 +1497,11 @@
   },
   {
     "player_name": "Dara O'Shea",
-    "sentiment_score": 0.7217
+    "sentiment_score": 0.8224
   },
   {
     "player_name": "Leif Davis",
-    "sentiment_score": 0.6298
+    "sentiment_score": 0.402
   },
   {
     "player_name": "Jacob Greaves",
@@ -1509,15 +1509,15 @@
   },
   {
     "player_name": "Ben Johnson",
-    "sentiment_score": -0.9606
+    "sentiment_score": -0.1949
   },
   {
     "player_name": "Darnell Furlong",
-    "sentiment_score": 0.739
+    "sentiment_score": 0.3762
   },
   {
     "player_name": "Marcelino N\u00fa\u00f1ez",
-    "sentiment_score": 0.2291
+    "sentiment_score": -0.9616
   },
   {
     "player_name": "Azor Matusiwa",
@@ -1525,15 +1525,15 @@
   },
   {
     "player_name": "Wes Burns",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9369
   },
   {
     "player_name": "Jack Taylor",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.6688
   },
   {
     "player_name": "Jack Clarke",
-    "sentiment_score": -0.4118
+    "sentiment_score": 0.9929
   },
   {
     "player_name": "Chiedozie Ogbene",
@@ -1541,19 +1541,19 @@
   },
   {
     "player_name": "Abdul Fatawu",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.1204
   },
   {
     "player_name": "Emersonn Correia da Silva",
-    "sentiment_score": -0.8895
+    "sentiment_score": -0.8913
   },
   {
     "player_name": "George Hirst",
-    "sentiment_score": 0.9444
+    "sentiment_score": 0.9983
   },
   {
     "player_name": "Jaden Philogene",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.4286
   },
   {
     "player_name": "Sam Szmodics",
@@ -1561,63 +1561,63 @@
   },
   {
     "player_name": "Chuba Akpom",
-    "sentiment_score": 0.9164
+    "sentiment_score": -0.0839
   },
   {
     "player_name": "Sindre Walle Egeli",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.6809
   },
   {
     "player_name": "Ali Al-Hamadi",
-    "sentiment_score": -0.9792
+    "sentiment_score": -0.0495
   },
   {
     "player_name": "Kasey McAteer",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.6607
   },
   {
     "player_name": "Anis Mehmeti",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9867
   },
   {
     "player_name": "Kayne van Oevelen",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9647
   },
   {
     "player_name": "Daizen Maeda",
-    "sentiment_score": 0.6682
+    "sentiment_score": 0.4852
   },
   {
     "player_name": "Kjell Scherpen",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9871
   },
   {
     "player_name": "Florentino Ibrain Morris Lu\u00eds",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.7836
   },
   {
     "player_name": "Julio Enciso",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.1277
   },
   {
     "player_name": "Abdoul Ouattara",
-    "sentiment_score": 0.9937
+    "sentiment_score": 0.0002
   },
   {
     "player_name": "Cameron Humphreys",
-    "sentiment_score": 0.9911
+    "sentiment_score": 0.8028
   },
   {
     "player_name": "Exequiel Palacios",
-    "sentiment_score": 0.5068
+    "sentiment_score": -0.4717
   },
   {
     "player_name": "Zian Flemming",
-    "sentiment_score": 0.4663
+    "sentiment_score": 0.6947
   },
   {
     "player_name": "Harry Wilson",
-    "sentiment_score": 0.7411
+    "sentiment_score": -0.0968
   },
   {
     "player_name": "Lucas Estella Perri",
@@ -1629,19 +1629,19 @@
   },
   {
     "player_name": "Joe Rodon",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.122
   },
   {
     "player_name": "Jayden Bogle",
-    "sentiment_score": -0.3532
+    "sentiment_score": -0.1215
   },
   {
     "player_name": "Gabriel Gudmundsson",
-    "sentiment_score": 0.2995
+    "sentiment_score": 0.1546
   },
   {
     "player_name": "James Justin",
-    "sentiment_score": -0.2275
+    "sentiment_score": -0.0945
   },
   {
     "player_name": "Sebastiaan Bornauw",
@@ -1649,71 +1649,71 @@
   },
   {
     "player_name": "Tarik Muharemovi\u0107",
-    "sentiment_score": -0.0264
+    "sentiment_score": -0.1696
   },
   {
     "player_name": "Anton Stach",
-    "sentiment_score": -0.0086
+    "sentiment_score": 0.3544
   },
   {
     "player_name": "Noah Okafor",
-    "sentiment_score": 0.1214
+    "sentiment_score": 0.4796
   },
   {
     "player_name": "Brenden Aaronson",
-    "sentiment_score": 0.9835
+    "sentiment_score": 0.8464
   },
   {
     "player_name": "Ethan Ampadu",
-    "sentiment_score": 0.49
+    "sentiment_score": 0.6007
   },
   {
     "player_name": "Sean Longstaff",
-    "sentiment_score": 0.453
+    "sentiment_score": 0.5807
   },
   {
     "player_name": "Wilfried Gnonto",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.3754
   },
   {
     "player_name": "Jack Harrison",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.7622
   },
   {
     "player_name": "Daniel James",
-    "sentiment_score": 0.0668
+    "sentiment_score": -0.1345
   },
   {
     "player_name": "Ilia Gruev",
-    "sentiment_score": -0.9913
+    "sentiment_score": -0.5363
   },
   {
     "player_name": "Tanaka Ao",
-    "sentiment_score": 0.1639
+    "sentiment_score": 0.318
   },
   {
     "player_name": "Dominic Calvert-Lewin",
-    "sentiment_score": -0.1036
+    "sentiment_score": -0.2708
   },
   {
     "player_name": "Lukas Nmecha",
-    "sentiment_score": 0.3403
+    "sentiment_score": 0.1945
   },
   {
     "player_name": "Jo\u00ebl Piroe",
-    "sentiment_score": -0.5518
+    "sentiment_score": -0.9488
   },
   {
     "player_name": "Mateo Joseph Fern\u00e1ndez-Regatillo",
-    "sentiment_score": -0.299
+    "sentiment_score": -0.0487
   },
   {
     "player_name": "James Trafford",
-    "sentiment_score": -0.1789
+    "sentiment_score": 0.3133
   },
   {
     "player_name": "Nico Elvedi",
-    "sentiment_score": 0.4585
+    "sentiment_score": 0.6029
   },
   {
     "player_name": "Jayden Lienou",
@@ -1721,11 +1721,11 @@
   },
   {
     "player_name": "Alfie Cresswell",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9642
   },
   {
     "player_name": "Alex Cairns",
-    "sentiment_score": -0.9973
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Michael Zetterer",
@@ -1733,11 +1733,11 @@
   },
   {
     "player_name": "Melvin Bard",
-    "sentiment_score": 0.2757
+    "sentiment_score": 0.5525
   },
   {
     "player_name": "Jean-Matt\u00e9o Bahoya",
-    "sentiment_score": 0.2383
+    "sentiment_score": 0.2717
   },
   {
     "player_name": "Alisson Becker",
@@ -1745,7 +1745,7 @@
   },
   {
     "player_name": "Giorgi Mamardashvili",
-    "sentiment_score": 0.8918
+    "sentiment_score": -0.0124
   },
   {
     "player_name": "Freddie Woodman",
@@ -1765,23 +1765,23 @@
   },
   {
     "player_name": "Virgil van Dijk",
-    "sentiment_score": 0.3201
+    "sentiment_score": 0.1818
   },
   {
     "player_name": "Jeremie Frimpong",
-    "sentiment_score": 0.0148
+    "sentiment_score": -0.1359
   },
   {
     "player_name": "Milos Kerkez",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.1806
   },
   {
     "player_name": "Joe Gomez",
-    "sentiment_score": 0.2639
+    "sentiment_score": -0.2131
   },
   {
     "player_name": "Conor Bradley",
-    "sentiment_score": 0.0437
+    "sentiment_score": 0.1536
   },
   {
     "player_name": "Wellity Lucky",
@@ -1789,15 +1789,15 @@
   },
   {
     "player_name": "Jeremy Jacquet",
-    "sentiment_score": 0.0786
+    "sentiment_score": 0.3624
   },
   {
     "player_name": "Giovanni Leoni",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3276
   },
   {
     "player_name": "Kostas Tsimikas",
-    "sentiment_score": 0.6873
+    "sentiment_score": 0.4505
   },
   {
     "player_name": "Calvin Ramsay",
@@ -1805,31 +1805,31 @@
   },
   {
     "player_name": "Florian Wirtz",
-    "sentiment_score": 0.3581
+    "sentiment_score": 0.6427
   },
   {
     "player_name": "Cody Gakpo",
-    "sentiment_score": 0.0547
+    "sentiment_score": 0.2761
   },
   {
     "player_name": "Dominik Szoboszlai",
-    "sentiment_score": -0.0422
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Rio Ngumoha",
-    "sentiment_score": -0.0466
+    "sentiment_score": 0.0043
   },
   {
     "player_name": "Federico Chiesa",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.2497
   },
   {
     "player_name": "Ryan Gravenberch",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.2955
   },
   {
     "player_name": "Alexis Mac Allister",
-    "sentiment_score": 0.1501
+    "sentiment_score": 0.3547
   },
   {
     "player_name": "Curtis Jones",
@@ -1837,11 +1837,11 @@
   },
   {
     "player_name": "Endo Wataru",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3745
   },
   {
     "player_name": "Trey Nyoni",
-    "sentiment_score": 0.2005
+    "sentiment_score": 0.5495
   },
   {
     "player_name": "Stefan Baj\u010deti\u0107 Maquieira",
@@ -1849,83 +1849,83 @@
   },
   {
     "player_name": "Victor Munoz",
-    "sentiment_score": 0.2882
+    "sentiment_score": -0.5209
   },
   {
     "player_name": "James McConnell",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9845
   },
   {
     "player_name": "Alexander Isak",
-    "sentiment_score": -0.155
+    "sentiment_score": -0.2241
   },
   {
     "player_name": "Hugo Ekitik\u00e9",
-    "sentiment_score": -0.2937
+    "sentiment_score": -0.4518
   },
   {
     "player_name": "Lewis Koumas",
-    "sentiment_score": 0.9992
+    "sentiment_score": 0.6799
   },
   {
     "player_name": "Jayden Danns",
-    "sentiment_score": -0.2569
+    "sentiment_score": -0.2498
   },
   {
     "player_name": "Harvey Elliott",
-    "sentiment_score": -0.9198
+    "sentiment_score": 0.3575
   },
   {
     "player_name": "Ronald Araujo",
-    "sentiment_score": -0.3334
+    "sentiment_score": -0.1165
   },
   {
     "player_name": "Bradley Barcola",
-    "sentiment_score": 0.4115
+    "sentiment_score": 0.5605
   },
   {
     "player_name": "Enzo Fern\u00e1ndez",
-    "sentiment_score": 0.8949
+    "sentiment_score": 0.5613
   },
   {
     "player_name": "Iliman Ndiaye",
-    "sentiment_score": 0.7112
+    "sentiment_score": 0.9143
   },
   {
     "player_name": "Gianluigi Donnarumma",
-    "sentiment_score": -0.0284
+    "sentiment_score": -0.3577
   },
   {
     "player_name": "Marcus Bettinelli",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9911
   },
   {
     "player_name": "Nico O'Reilly",
-    "sentiment_score": 0.5737
+    "sentiment_score": 0.4839
   },
   {
     "player_name": "Marc Gu\u00e9hi",
-    "sentiment_score": 0.1461
+    "sentiment_score": 0.4104
   },
   {
     "player_name": "Matheus Nunes",
-    "sentiment_score": -0.9934
+    "sentiment_score": 0.0
   },
   {
     "player_name": "R\u00faben dos Santos Gato Alves Dias",
-    "sentiment_score": 0.2404
+    "sentiment_score": 0.5271
   },
   {
     "player_name": "Jo\u0161ko Gvardiol",
-    "sentiment_score": -0.2991
+    "sentiment_score": 0.2638
   },
   {
     "player_name": "Rayan A\u00eft-Nouri",
-    "sentiment_score": -0.1812
+    "sentiment_score": -0.6661
   },
   {
     "player_name": "Abdukodir Khusanov",
-    "sentiment_score": 0.1589
+    "sentiment_score": 0.0455
   },
   {
     "player_name": "Max Alleyne",
@@ -1933,27 +1933,27 @@
   },
   {
     "player_name": "Rico Lewis",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9925
   },
   {
     "player_name": "Vitor de Oliveira Nunes dos Reis",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.464
   },
   {
     "player_name": "Antoine Semenyo",
-    "sentiment_score": 0.4302
+    "sentiment_score": 0.3522
   },
   {
     "player_name": "Phil Foden",
-    "sentiment_score": 0.974
+    "sentiment_score": 0.2416
   },
   {
     "player_name": "Rayan Cherki",
-    "sentiment_score": -0.1971
+    "sentiment_score": -0.0291
   },
   {
     "player_name": "J\u00e9r\u00e9my Doku",
-    "sentiment_score": -0.4647
+    "sentiment_score": -0.5756
   },
   {
     "player_name": "Rodrigo 'Rodri' Hernandez Cascante",
@@ -1961,43 +1961,43 @@
   },
   {
     "player_name": "Tijjani Reijnders",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9972
   },
   {
     "player_name": "Mateo Kova\u010di\u0107",
-    "sentiment_score": 0.9372
+    "sentiment_score": 0.4987
   },
   {
     "player_name": "Claudio Echeverri",
-    "sentiment_score": -0.0902
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Kalvin Phillips",
-    "sentiment_score": -0.1079
+    "sentiment_score": 0.0162
   },
   {
     "player_name": "Divine Mukasa",
-    "sentiment_score": 0.9747
+    "sentiment_score": 0.8189
   },
   {
     "player_name": "Jeremy Monga",
-    "sentiment_score": -0.9325
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Erling Haaland",
-    "sentiment_score": 0.6706
+    "sentiment_score": 0.4862
   },
   {
     "player_name": "Elliot Anderson",
-    "sentiment_score": -0.2637
+    "sentiment_score": 0.0819
   },
   {
     "player_name": "Ger\u00f3nimo Rulli",
-    "sentiment_score": -0.9954
+    "sentiment_score": 0.6223
   },
   {
     "player_name": "Ayyoub Bouaddi",
-    "sentiment_score": 0.7007
+    "sentiment_score": 0.8103
   },
   {
     "player_name": "Ryan McAidoo",
@@ -2009,7 +2009,7 @@
   },
   {
     "player_name": "Allan Andrade Elias",
-    "sentiment_score": 0.4662
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Floyd Samba",
@@ -2017,23 +2017,23 @@
   },
   {
     "player_name": "Youri Tielemans",
-    "sentiment_score": -0.9952
+    "sentiment_score": 0.143
   },
   {
     "player_name": "Carlos Baleba",
-    "sentiment_score": -0.5444
+    "sentiment_score": -0.6551
   },
   {
     "player_name": "Andrey Nascimento dos Santos",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.8943
   },
   {
     "player_name": "Karl Darlow",
-    "sentiment_score": -0.9565
+    "sentiment_score": -0.8555
   },
   {
     "player_name": "Senne Lammens",
-    "sentiment_score": 0.0187
+    "sentiment_score": -0.0697
   },
   {
     "player_name": "Altay Bay\u0131nd\u0131r",
@@ -2041,43 +2041,43 @@
   },
   {
     "player_name": "Tom Heaton",
-    "sentiment_score": 0.997
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Patrick Dorgu",
-    "sentiment_score": -0.5497
+    "sentiment_score": -0.3832
   },
   {
     "player_name": "Matthijs de Ligt",
-    "sentiment_score": -0.1824
+    "sentiment_score": -0.0976
   },
   {
     "player_name": "Diogo Dalot Teixeira",
-    "sentiment_score": 0.5495
+    "sentiment_score": 0.0903
   },
   {
     "player_name": "Harry Maguire",
-    "sentiment_score": -0.2138
+    "sentiment_score": -0.379
   },
   {
     "player_name": "Lisandro Mart\u00ednez",
-    "sentiment_score": 0.1916
+    "sentiment_score": 0.0738
   },
   {
     "player_name": "Leny Yoro",
-    "sentiment_score": -0.4306
+    "sentiment_score": -0.2346
   },
   {
     "player_name": "Ayden Heaven",
-    "sentiment_score": -0.7284
+    "sentiment_score": -0.1725
   },
   {
     "player_name": "Noussair Mazraoui",
-    "sentiment_score": -0.1294
+    "sentiment_score": 0.0815
   },
   {
     "player_name": "Luke Shaw",
-    "sentiment_score": -0.1814
+    "sentiment_score": -0.1836
   },
   {
     "player_name": "Harry Amass",
@@ -2089,19 +2089,19 @@
   },
   {
     "player_name": "Bruno Borges Fernandes",
-    "sentiment_score": -0.1739
+    "sentiment_score": -0.0415
   },
   {
     "player_name": "Bryan Mbeumo",
-    "sentiment_score": -0.4688
+    "sentiment_score": -0.3205
   },
   {
     "player_name": "Matheus Santos Carneiro da Cunha",
-    "sentiment_score": -0.281
+    "sentiment_score": -0.206
   },
   {
     "player_name": "Marcus Rashford",
-    "sentiment_score": 0.0598
+    "sentiment_score": -0.2614
   },
   {
     "player_name": "Mason Mount",
@@ -2109,15 +2109,15 @@
   },
   {
     "player_name": "Amad Diallo",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.993
   },
   {
     "player_name": "Kobbie Mainoo",
-    "sentiment_score": -0.4434
+    "sentiment_score": -0.6454
   },
   {
     "player_name": "Manuel Ugarte Ribeiro",
-    "sentiment_score": -0.9811
+    "sentiment_score": -0.5192
   },
   {
     "player_name": "Jack Fletcher",
@@ -2125,11 +2125,11 @@
   },
   {
     "player_name": "Shea Lacey",
-    "sentiment_score": -0.3314
+    "sentiment_score": -0.2834
   },
   {
     "player_name": "Toby Collyer",
-    "sentiment_score": -0.8321
+    "sentiment_score": 0.2369
   },
   {
     "player_name": "Bendito Mantato",
@@ -2137,27 +2137,27 @@
   },
   {
     "player_name": "Tyler Fletcher",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.998
   },
   {
     "player_name": "Benjamin Sesko",
-    "sentiment_score": 0.2306
+    "sentiment_score": 0.3396
   },
   {
     "player_name": "Joshua Zirkzee",
-    "sentiment_score": -0.1319
+    "sentiment_score": -0.3484
   },
   {
     "player_name": "Chido Obi",
-    "sentiment_score": -0.9821
+    "sentiment_score": -0.6668
   },
   {
     "player_name": "Nico Gonz\u00e1lez Iglesias",
-    "sentiment_score": 0.9984
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Nick Pope",
-    "sentiment_score": -0.659
+    "sentiment_score": -0.8309
   },
   {
     "player_name": "Mark Gillespie",
@@ -2165,31 +2165,31 @@
   },
   {
     "player_name": "Ewen Jaouen",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.2785
   },
   {
     "player_name": "Malick Thiaw",
-    "sentiment_score": 0.7706
+    "sentiment_score": -0.2128
   },
   {
     "player_name": "Fabian Sch\u00e4r",
-    "sentiment_score": 0.2685
+    "sentiment_score": -0.461
   },
   {
     "player_name": "Sven Botman",
-    "sentiment_score": -0.9915
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Dan Burn",
-    "sentiment_score": -0.2899
+    "sentiment_score": 0.3377
   },
   {
     "player_name": "Lewis Hall",
-    "sentiment_score": 0.1269
+    "sentiment_score": 0.0145
   },
   {
     "player_name": "Tino Livramento",
-    "sentiment_score": 0.2766
+    "sentiment_score": 0.5561
   },
   {
     "player_name": "Alex Murphy",
@@ -2197,11 +2197,11 @@
   },
   {
     "player_name": "Harvey Barnes",
-    "sentiment_score": -0.0197
+    "sentiment_score": 0.5295
   },
   {
     "player_name": "Anthony Elanga",
-    "sentiment_score": 0.0623
+    "sentiment_score": 0.4746
   },
   {
     "player_name": "Jacob Ramsey",
@@ -2209,11 +2209,11 @@
   },
   {
     "player_name": "Jacob Murphy",
-    "sentiment_score": 0.9939
+    "sentiment_score": 0.9918
   },
   {
     "player_name": "Joelinton C\u00e1ssio Apolin\u00e1rio de Lira",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.879
   },
   {
     "player_name": "Lewis Miley",
@@ -2221,27 +2221,27 @@
   },
   {
     "player_name": "Joe Willock",
-    "sentiment_score": -0.0661
+    "sentiment_score": 0.2851
   },
   {
     "player_name": "Bazoumana Tour\u00e9",
-    "sentiment_score": -0.735
+    "sentiment_score": -0.1844
   },
   {
     "player_name": "Sean Steur",
-    "sentiment_score": -0.2341
+    "sentiment_score": 0.3532
   },
   {
     "player_name": "Nick Woltemade",
-    "sentiment_score": -0.535
+    "sentiment_score": -0.3636
   },
   {
     "player_name": "Yoane Wissa",
-    "sentiment_score": -0.552
+    "sentiment_score": -0.1256
   },
   {
     "player_name": "William Osula",
-    "sentiment_score": 0.1343
+    "sentiment_score": 0.0729
   },
   {
     "player_name": "Sean Neave",
@@ -2249,15 +2249,15 @@
   },
   {
     "player_name": "Aladji Bamba",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.5884
   },
   {
     "player_name": "Luk\u00e1s Horn\u00edcek",
-    "sentiment_score": 0.5735
+    "sentiment_score": 0.5878
   },
   {
     "player_name": "Amar Dedic",
-    "sentiment_score": -0.0018
+    "sentiment_score": 0.1899
   },
   {
     "player_name": "Leo Shahar",
@@ -2265,11 +2265,11 @@
   },
   {
     "player_name": "Matias Fernandez-Pardo",
-    "sentiment_score": -0.3255
+    "sentiment_score": -0.1984
   },
   {
     "player_name": "Mason Miley",
-    "sentiment_score": -0.9608
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Miodrag Pivas",
@@ -2277,7 +2277,7 @@
   },
   {
     "player_name": "Vakhtang Salia",
-    "sentiment_score": -0.9939
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Michael Mills",
@@ -2289,15 +2289,15 @@
   },
   {
     "player_name": "Liam Delap",
-    "sentiment_score": -0.1116
+    "sentiment_score": -0.1378
   },
   {
     "player_name": "Daniel Mu\u00f1oz Mej\u00eda",
-    "sentiment_score": -0.9994
+    "sentiment_score": 0.9791
   },
   {
     "player_name": "Matz Sels",
-    "sentiment_score": 0.5353
+    "sentiment_score": 0.8518
   },
   {
     "player_name": "John Victor Maciel Furtado",
@@ -2313,7 +2313,7 @@
   },
   {
     "player_name": "Nikola Milenkovi\u0107",
-    "sentiment_score": 0.8477
+    "sentiment_score": 0.0516
   },
   {
     "player_name": "Murillo Costa dos Santos",
@@ -2321,7 +2321,7 @@
   },
   {
     "player_name": "Ola Aina",
-    "sentiment_score": 0.9657
+    "sentiment_score": 0.6414
   },
   {
     "player_name": "Jair Paula da Cunha Filho",
@@ -2329,7 +2329,7 @@
   },
   {
     "player_name": "Nicol\u00f2 Savona",
-    "sentiment_score": -0.1112
+    "sentiment_score": 0.2118
   },
   {
     "player_name": "Omar Richards",
@@ -2345,35 +2345,35 @@
   },
   {
     "player_name": "Tyler Bindon",
-    "sentiment_score": 0.9569
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Morgan Gibbs-White",
-    "sentiment_score": 0.6019
+    "sentiment_score": 0.7446
   },
   {
     "player_name": "Callum Hudson-Odoi",
-    "sentiment_score": 0.1744
+    "sentiment_score": -0.9978
   },
   {
     "player_name": "Dan Ndoye",
-    "sentiment_score": 0.9674
+    "sentiment_score": 0.9874
   },
   {
     "player_name": "Omari Hutchinson",
-    "sentiment_score": 0.9049
+    "sentiment_score": -0.7096
   },
   {
     "player_name": "Dilane Bakwa",
-    "sentiment_score": -0.9991
+    "sentiment_score": -0.6451
   },
   {
     "player_name": "James McAtee",
-    "sentiment_score": 0.2762
+    "sentiment_score": -0.2822
   },
   {
     "player_name": "Nicol\u00e1s Dom\u00ednguez",
-    "sentiment_score": 0.9788
+    "sentiment_score": 0.5004
   },
   {
     "player_name": "Ibrahim Sangar\u00e9",
@@ -2381,27 +2381,27 @@
   },
   {
     "player_name": "Ryan Yates",
-    "sentiment_score": 0.6901
+    "sentiment_score": 0.723
   },
   {
     "player_name": "Chris Wood",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.3874
   },
   {
     "player_name": "Igor Jesus Maciel da Cruz",
-    "sentiment_score": -0.1433
+    "sentiment_score": -0.9671
   },
   {
     "player_name": "Arnaud Kalimuendo",
-    "sentiment_score": 0.2335
+    "sentiment_score": -0.3135
   },
   {
     "player_name": "Xaver Schlager",
-    "sentiment_score": 0.1923
+    "sentiment_score": 0.9978
   },
   {
     "player_name": "Ousmane Diomande",
-    "sentiment_score": 0.3762
+    "sentiment_score": 0.3837
   },
   {
     "player_name": "Steven Benda",
@@ -2409,27 +2409,27 @@
   },
   {
     "player_name": "Jan Paul van Hecke",
-    "sentiment_score": 0.6917
+    "sentiment_score": 0.1494
   },
   {
     "player_name": "Tosin Adarabioyo",
-    "sentiment_score": 0.3348
+    "sentiment_score": -0.339
   },
   {
     "player_name": "Omar Marmoush",
-    "sentiment_score": -0.2028
+    "sentiment_score": -0.1174
   },
   {
     "player_name": "S\u00e1vio Moreira de Oliveira",
-    "sentiment_score": -0.9906
+    "sentiment_score": -0.0258
   },
   {
     "player_name": "Sandro Tonali",
-    "sentiment_score": 0.3599
+    "sentiment_score": 0.5815
   },
   {
     "player_name": "Guglielmo Vicario",
-    "sentiment_score": -0.9067
+    "sentiment_score": -0.9995
   },
   {
     "player_name": "Brandon Austin",
@@ -2437,7 +2437,7 @@
   },
   {
     "player_name": "Anton\u00edn Kinsk\u00fd",
-    "sentiment_score": 0.2219
+    "sentiment_score": 0.7627
   },
   {
     "player_name": "Martin Dubravka",
@@ -2445,23 +2445,23 @@
   },
   {
     "player_name": "Marcos Senesi Bar\u00f3n",
-    "sentiment_score": -0.1166
+    "sentiment_score": 0.5983
   },
   {
     "player_name": "Pedro Porro Sauceda",
-    "sentiment_score": -0.3268
+    "sentiment_score": -0.3093
   },
   {
     "player_name": "Cristian Romero",
-    "sentiment_score": 0.994
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Andrew Robertson",
-    "sentiment_score": -0.0763
+    "sentiment_score": -0.2961
   },
   {
     "player_name": "Micky van de Ven",
-    "sentiment_score": 0.7236
+    "sentiment_score": 0.1087
   },
   {
     "player_name": "Djed Spence",
@@ -2469,7 +2469,7 @@
   },
   {
     "player_name": "Destiny Udogie",
-    "sentiment_score": 0.1987
+    "sentiment_score": -0.41
   },
   {
     "player_name": "Ashley Phillips",
@@ -2481,7 +2481,7 @@
   },
   {
     "player_name": "Jun'ai Byfield",
-    "sentiment_score": 0.498
+    "sentiment_score": 0.5533
   },
   {
     "player_name": "James Rowswell",
@@ -2489,31 +2489,31 @@
   },
   {
     "player_name": "Jo\u00e3o Victor de Souza Menezes",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9966
   },
   {
     "player_name": "Mohammed Kudus",
-    "sentiment_score": 0.2442
+    "sentiment_score": -0.2446
   },
   {
     "player_name": "Xavi Simons",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.0825
   },
   {
     "player_name": "Mathys Tel",
-    "sentiment_score": 0.3252
+    "sentiment_score": 0.1945
   },
   {
     "player_name": "James Maddison",
-    "sentiment_score": 0.2886
+    "sentiment_score": 0.0475
   },
   {
     "player_name": "Rodrigo Bentancur",
-    "sentiment_score": 0.4758
+    "sentiment_score": 0.295
   },
   {
     "player_name": "Wilson Odobert",
-    "sentiment_score": -0.3871
+    "sentiment_score": -0.6201
   },
   {
     "player_name": "Pape Matar Sarr",
@@ -2521,23 +2521,23 @@
   },
   {
     "player_name": "Conor Gallagher",
-    "sentiment_score": -0.411
+    "sentiment_score": -0.7003
   },
   {
     "player_name": "Lucas Bergvall",
-    "sentiment_score": 0.6941
+    "sentiment_score": 0.6456
   },
   {
     "player_name": "Dejan Kulusevski",
-    "sentiment_score": 0.1765
+    "sentiment_score": 0.109
   },
   {
     "player_name": "Archie Gray",
-    "sentiment_score": 0.8783
+    "sentiment_score": 0.8007
   },
   {
     "player_name": "Mikey Moore",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.5802
   },
   {
     "player_name": "Callum Olusesi",
@@ -2545,27 +2545,27 @@
   },
   {
     "player_name": "Mateus Fernandes",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.1979
   },
   {
     "player_name": "Dominic Solanke-Mitchell",
-    "sentiment_score": -0.1078
+    "sentiment_score": -0.3403
   },
   {
     "player_name": "Richarlison de Andrade",
-    "sentiment_score": 0.0199
+    "sentiment_score": -0.1069
   },
   {
     "player_name": "Dane Scarlett",
-    "sentiment_score": -0.4624
+    "sentiment_score": 0.9937
   },
   {
     "player_name": "Mykhailo Mudryk",
-    "sentiment_score": -0.4488
+    "sentiment_score": -0.5792
   },
   {
     "player_name": "Luca Williams-Barnett",
-    "sentiment_score": 0.1347
+    "sentiment_score": 0.4285
   },
   {
     "player_name": "Luca Gunter",
@@ -2573,15 +2573,15 @@
   },
   {
     "player_name": "Kevin Danso",
-    "sentiment_score": -0.8383
+    "sentiment_score": -0.9912
   },
   {
     "player_name": "Robin Roefs",
-    "sentiment_score": 0.3233
+    "sentiment_score": 0.4059
   },
   {
     "player_name": "Anthony Patterson",
-    "sentiment_score": 0.9909
+    "sentiment_score": -0.119
   },
   {
     "player_name": "Melker Ellborg",
@@ -2589,23 +2589,23 @@
   },
   {
     "player_name": "Daniel Ballard",
-    "sentiment_score": -0.9942
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Nordi Mukiele",
-    "sentiment_score": -0.3897
+    "sentiment_score": -0.6046
   },
   {
     "player_name": "Trai Hume",
-    "sentiment_score": 0.0948
+    "sentiment_score": 0.0571
   },
   {
     "player_name": "Omar Alderete",
-    "sentiment_score": -0.6198
+    "sentiment_score": 0.9936
   },
   {
     "player_name": "Reinildo Mandava",
-    "sentiment_score": 0.09
+    "sentiment_score": -0.1775
   },
   {
     "player_name": "Jenson Seelt",
@@ -2617,27 +2617,27 @@
   },
   {
     "player_name": "Luke O'Nien",
-    "sentiment_score": -0.7656
+    "sentiment_score": -0.3861
   },
   {
     "player_name": "Arthur Masuaku",
-    "sentiment_score": 0.0
+    "sentiment_score": -0.9992
   },
   {
     "player_name": "Thomas Meunier",
-    "sentiment_score": -0.4389
+    "sentiment_score": -0.3301
   },
   {
     "player_name": "Enzo Le F\u00e9e",
-    "sentiment_score": -0.1737
+    "sentiment_score": -0.4787
   },
   {
     "player_name": "Habib Diarra",
-    "sentiment_score": 0.4685
+    "sentiment_score": -0.207
   },
   {
     "player_name": "Granit Xhaka",
-    "sentiment_score": 0.2119
+    "sentiment_score": 0.1598
   },
   {
     "player_name": "Noah Sadiki",
@@ -2645,7 +2645,7 @@
   },
   {
     "player_name": "Simon Adingra",
-    "sentiment_score": -0.4738
+    "sentiment_score": 0.1713
   },
   {
     "player_name": "Romaine Mundle",
@@ -2653,15 +2653,15 @@
   },
   {
     "player_name": "Chris Rigg",
-    "sentiment_score": 0.2314
+    "sentiment_score": -0.1573
   },
   {
     "player_name": "Chemsdine Talbi",
-    "sentiment_score": -0.8371
+    "sentiment_score": -0.861
   },
   {
     "player_name": "Djiamgone Jocelin Ta Bi",
-    "sentiment_score": 0.9834
+    "sentiment_score": 0.0
   },
   {
     "player_name": "Nilson Angulo",
@@ -2669,11 +2669,11 @@
   },
   {
     "player_name": "Brian Brobbey",
-    "sentiment_score": 0.0706
+    "sentiment_score": 0.1769
   },
   {
     "player_name": "Wilson Isidor",
-    "sentiment_score": 0.4737
+    "sentiment_score": 0.4984
   },
   {
     "player_name": "Dayann M\u00e9thalie",
@@ -2681,11 +2681,11 @@
   },
   {
     "player_name": "Jules Ahoka",
-    "sentiment_score": -0.4247
+    "sentiment_score": -0.4453
   },
   {
     "player_name": "Malick Fofana",
-    "sentiment_score": -0.4452
+    "sentiment_score": -0.6066
   },
   {
     "player_name": "Juan Angulo",
@@ -2701,10 +2701,10 @@
   },
   {
     "player_name": "Tom Proctor",
-    "sentiment_score": 0.0
+    "sentiment_score": 0.9571
   },
   {
     "player_name": "Jenson Jones",
-    "sentiment_score": 0.503
+    "sentiment_score": 0.8707
   }
 ]
