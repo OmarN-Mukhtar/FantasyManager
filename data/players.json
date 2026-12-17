@@ -71,7 +71,7 @@
     "total_points": 82,
     "form": 3.2,
     "points_per_game": 5.5,
-    "selected_by_percent": 29.7,
+    "selected_by_percent": 29.8,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -147,7 +147,7 @@
     "total_points": 65,
     "form": 1.6,
     "points_per_game": 4.6,
-    "selected_by_percent": 40.4,
+    "selected_by_percent": 40.3,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -276,11 +276,11 @@
     "team_id": 1,
     "position": "MID",
     "element_type": 3,
-    "now_cost": 6.6,
+    "now_cost": 6.7,
     "total_points": 75,
     "form": 5.0,
     "points_per_game": 5.0,
-    "selected_by_percent": 16.3,
+    "selected_by_percent": 16.7,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -299,7 +299,7 @@
     "total_points": 39,
     "form": 3.4,
     "points_per_game": 3.2,
-    "selected_by_percent": 0.9,
+    "selected_by_percent": 0.8,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -470,7 +470,7 @@
     "total_points": 57,
     "form": 4.4,
     "points_per_game": 3.8,
-    "selected_by_percent": 5.9,
+    "selected_by_percent": 6.0,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -508,7 +508,7 @@
     "total_points": 62,
     "form": 1.0,
     "points_per_game": 5.2,
-    "selected_by_percent": 18.6,
+    "selected_by_percent": 18.5,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -945,7 +945,7 @@
     "total_points": 64,
     "form": 4.8,
     "points_per_game": 5.3,
-    "selected_by_percent": 8.7,
+    "selected_by_percent": 8.6,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1097,7 +1097,7 @@
     "total_points": 48,
     "form": 3.4,
     "points_per_game": 3.4,
-    "selected_by_percent": 3.9,
+    "selected_by_percent": 3.8,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1268,7 +1268,7 @@
     "total_points": 47,
     "form": 3.4,
     "points_per_game": 3.1,
-    "selected_by_percent": 3.7,
+    "selected_by_percent": 3.8,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1325,7 +1325,7 @@
     "total_points": 77,
     "form": 7.0,
     "points_per_game": 5.1,
-    "selected_by_percent": 11.2,
+    "selected_by_percent": 11.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1686,7 +1686,7 @@
     "total_points": 80,
     "form": 3.8,
     "points_per_game": 5.3,
-    "selected_by_percent": 31.3,
+    "selected_by_percent": 31.5,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1876,7 +1876,7 @@
     "total_points": 39,
     "form": 5.0,
     "points_per_game": 4.3,
-    "selected_by_percent": 0.3,
+    "selected_by_percent": 0.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1895,7 +1895,7 @@
     "total_points": 71,
     "form": 6.4,
     "points_per_game": 4.7,
-    "selected_by_percent": 3.3,
+    "selected_by_percent": 3.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -1914,7 +1914,7 @@
     "total_points": 66,
     "form": 4.8,
     "points_per_game": 4.7,
-    "selected_by_percent": 6.0,
+    "selected_by_percent": 5.9,
     "status": "d",
     "chance_of_playing_next_round": 75
   },
@@ -2047,7 +2047,7 @@
     "total_points": 61,
     "form": 7.0,
     "points_per_game": 4.1,
-    "selected_by_percent": 2.4,
+    "selected_by_percent": 2.5,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -2161,7 +2161,7 @@
     "total_points": 24,
     "form": 1.6,
     "points_per_game": 2.0,
-    "selected_by_percent": 0.4,
+    "selected_by_percent": 0.3,
     "status": "d",
     "chance_of_playing_next_round": 75
   },
@@ -2199,7 +2199,7 @@
     "total_points": 54,
     "form": 5.4,
     "points_per_game": 3.9,
-    "selected_by_percent": 0.3,
+    "selected_by_percent": 0.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -2617,7 +2617,7 @@
     "total_points": 92,
     "form": 4.4,
     "points_per_game": 6.1,
-    "selected_by_percent": 48.6,
+    "selected_by_percent": 48.7,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -2674,7 +2674,7 @@
     "total_points": 73,
     "form": 4.4,
     "points_per_game": 4.9,
-    "selected_by_percent": 4.3,
+    "selected_by_percent": 4.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -2902,7 +2902,7 @@
     "total_points": 89,
     "form": 3.8,
     "points_per_game": 5.9,
-    "selected_by_percent": 13.8,
+    "selected_by_percent": 13.9,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -3396,7 +3396,7 @@
     "total_points": 71,
     "form": 6.0,
     "points_per_game": 4.7,
-    "selected_by_percent": 4.5,
+    "selected_by_percent": 4.6,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -3529,7 +3529,7 @@
     "total_points": 47,
     "form": 0.0,
     "points_per_game": 7.8,
-    "selected_by_percent": 22.5,
+    "selected_by_percent": 22.4,
     "status": "i",
     "chance_of_playing_next_round": 100
   },
@@ -3852,7 +3852,7 @@
     "total_points": 46,
     "form": 2.8,
     "points_per_game": 3.5,
-    "selected_by_percent": 6.3,
+    "selected_by_percent": 6.2,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -4632,8 +4632,8 @@
     "form": 1.6,
     "points_per_game": 1.6,
     "selected_by_percent": 0.0,
-    "status": "d",
-    "chance_of_playing_next_round": 75
+    "status": "a",
+    "chance_of_playing_next_round": 100
   },
   {
     "id": 208,
@@ -4916,7 +4916,7 @@
     "total_points": 36,
     "form": 6.6,
     "points_per_game": 5.1,
-    "selected_by_percent": 3.1,
+    "selected_by_percent": 3.2,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -5372,7 +5372,7 @@
     "total_points": 71,
     "form": 4.2,
     "points_per_game": 4.7,
-    "selected_by_percent": 7.1,
+    "selected_by_percent": 7.0,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -5577,7 +5577,7 @@
     "team_id": 9,
     "position": "DEF",
     "element_type": 2,
-    "now_cost": 4.4,
+    "now_cost": 4.3,
     "total_points": 28,
     "form": 0.4,
     "points_per_game": 4.7,
@@ -6474,7 +6474,7 @@
     "total_points": 68,
     "form": 4.0,
     "points_per_game": 4.9,
-    "selected_by_percent": 7.5,
+    "selected_by_percent": 7.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -7344,7 +7344,7 @@
     "team_id": 12,
     "position": "MID",
     "element_type": 3,
-    "now_cost": 5.4,
+    "now_cost": 5.3,
     "total_points": 25,
     "form": 1.6,
     "points_per_game": 1.8,
@@ -7401,7 +7401,7 @@
     "team_id": 12,
     "position": "MID",
     "element_type": 3,
-    "now_cost": 5.4,
+    "now_cost": 5.3,
     "total_points": 11,
     "form": 0.4,
     "points_per_game": 1.4,
@@ -7861,7 +7861,7 @@
     "total_points": 79,
     "form": 4.6,
     "points_per_game": 5.3,
-    "selected_by_percent": 13.2,
+    "selected_by_percent": 13.4,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -8070,7 +8070,7 @@
     "total_points": 72,
     "form": 6.6,
     "points_per_game": 4.8,
-    "selected_by_percent": 26.9,
+    "selected_by_percent": 27.0,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -8412,7 +8412,7 @@
     "total_points": 56,
     "form": 2.6,
     "points_per_game": 4.0,
-    "selected_by_percent": 13.7,
+    "selected_by_percent": 13.6,
     "status": "d",
     "chance_of_playing_next_round": 50
   },
@@ -8526,7 +8526,7 @@
     "total_points": 67,
     "form": 4.6,
     "points_per_game": 4.5,
-    "selected_by_percent": 7.9,
+    "selected_by_percent": 8.0,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -8640,7 +8640,7 @@
     "total_points": 55,
     "form": 5.2,
     "points_per_game": 4.2,
-    "selected_by_percent": 17.6,
+    "selected_by_percent": 17.5,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -8849,7 +8849,7 @@
     "total_points": 74,
     "form": 2.6,
     "points_per_game": 5.3,
-    "selected_by_percent": 26.5,
+    "selected_by_percent": 26.3,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -9495,7 +9495,7 @@
     "total_points": 101,
     "form": 6.2,
     "points_per_game": 6.7,
-    "selected_by_percent": 78.0,
+    "selected_by_percent": 78.1,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -9514,7 +9514,7 @@
     "total_points": 53,
     "form": 4.8,
     "points_per_game": 3.5,
-    "selected_by_percent": 3.5,
+    "selected_by_percent": 3.6,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -9989,7 +9989,7 @@
     "total_points": 71,
     "form": 5.2,
     "points_per_game": 5.1,
-    "selected_by_percent": 20.7,
+    "selected_by_percent": 20.6,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -10008,7 +10008,7 @@
     "total_points": 60,
     "form": 2.8,
     "points_per_game": 4.0,
-    "selected_by_percent": 12.3,
+    "selected_by_percent": 12.2,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -10027,7 +10027,7 @@
     "total_points": 62,
     "form": 3.4,
     "points_per_game": 4.4,
-    "selected_by_percent": 6.2,
+    "selected_by_percent": 6.1,
     "status": "d",
     "chance_of_playing_next_round": 75
   },
@@ -10521,7 +10521,7 @@
     "total_points": 80,
     "form": 7.2,
     "points_per_game": 5.3,
-    "selected_by_percent": 24.2,
+    "selected_by_percent": 24.0,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -11566,7 +11566,7 @@
     "total_points": 72,
     "form": 3.0,
     "points_per_game": 5.1,
-    "selected_by_percent": 23.1,
+    "selected_by_percent": 22.7,
     "status": "d",
     "chance_of_playing_next_round": 75
   },
@@ -11699,7 +11699,7 @@
     "total_points": 59,
     "form": 3.8,
     "points_per_game": 3.9,
-    "selected_by_percent": 17.2,
+    "selected_by_percent": 17.1,
     "status": "a",
     "chance_of_playing_next_round": 100
   },
@@ -12726,8 +12726,8 @@
     "form": 2.0,
     "points_per_game": 1.8,
     "selected_by_percent": 0.0,
-    "status": "a",
-    "chance_of_playing_next_round": 100
+    "status": "d",
+    "chance_of_playing_next_round": 75
   },
   {
     "id": 549,
@@ -12745,8 +12745,8 @@
     "form": 2.2,
     "points_per_game": 1.9,
     "selected_by_percent": 0.1,
-    "status": "d",
-    "chance_of_playing_next_round": 75
+    "status": "i",
+    "chance_of_playing_next_round": 100
   },
   {
     "id": 550,
@@ -12822,7 +12822,7 @@
     "points_per_game": 3.2,
     "selected_by_percent": 0.7,
     "status": "d",
-    "chance_of_playing_next_round": 75
+    "chance_of_playing_next_round": 50
   },
   {
     "id": 612,
